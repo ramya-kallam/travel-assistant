@@ -52,3 +52,13 @@ __pycache__/
 *.pyo
 *.pyd
 .pytest_cache/
+
+# Generated outputs
+presentation_graphs/
+tmp/
+*convergence*.png
+*.png
+ga_metrics/
+
+# Tests
+tests/
