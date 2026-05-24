@@ -1,0 +1,24 @@
+{
+  "event_type": "weather_change",
+  "severity": "high",
+  "action": "weather_swap_outdoor_indoor",
+  "changes": {
+    "reason": "Heavy rain detected in Manali area"
+  },
+  "current_location": {
+    "name": "Manali Mall Road",
+    "lat": 32.2432,
+    "lon": 77.1892
+  },
+  "weather_events": [
+    {
+      "lat": 32.2432,
+      "lon": 77.1892,
+      "radius_km": 5,
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "severity": "heavy_rain"
+    }
+  ],
+  "current_time": "10:00"
+}

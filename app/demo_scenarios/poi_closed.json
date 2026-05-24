@@ -1,0 +1,32 @@
+{
+  "trip_id": "overflow_trip_001",
+  "current_day": 1,
+  "current_time": "11:00",
+  "time_left_today": 7.0,
+  "total_days": 3,
+  "current_location": {
+    "name": "Hadimba Temple Area",
+    "lat": 32.2422,
+    "lon": 77.1778
+  },
+  "remaining_pois": [
+    {"poi_name": "Mall Road Walk", "duration": 2.5, "rating": 4.3, "day": 1, "category": "outdoor"},
+    {"poi_name": "Solang Valley", "duration": 4.0, "rating": 4.7, "day": 2, "category": "outdoor"},
+    {"poi_name": "Atal Tunnel", "duration": 2.5, "rating": 4.6, "day": 2, "category": "outdoor"},
+    {"poi_name": "Cafe 1947", "duration": 1.5, "rating": 4.4, "day": 2, "category": "food"},
+    {"poi_name": "Naggar Castle", "duration": 2.5, "rating": 4.5, "day": 3, "category": "indoor"},
+    {"poi_name": "Art Gallery", "duration": 1.5, "rating": 4.2, "day": 3, "category": "indoor"}
+  ],
+  "visited_pois": [],
+  "dropped_pois": [],
+  "event_type": "poi_closed",
+  "event_data": {
+    "closed_poi": "Mall Road Walk",
+    "reason": "Mall Road closed due to ongoing festival preparations",
+    "alternative_suggestion": "Visit Old Manali instead"
+  },
+  "severity": null,
+  "action": null,
+  "changes": {},
+  "new_itinerary": null
+}

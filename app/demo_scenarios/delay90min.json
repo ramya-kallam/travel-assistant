@@ -1,0 +1,189 @@
+{
+  "trip_id": "overflow_trip_001",
+  "current_day": 1,
+  "current_time": "14:00",
+  "time_left_today": 3.5,
+  "total_days": 3,
+
+  "current_location": {
+    "name": "Manali Mall Road",
+    "lat": 32.2432,
+    "lon": 77.1892
+  },
+
+  "remaining_pois": [
+    {
+      "poi_name": "Mall Road Walk",
+      "duration": 2.5,
+      "rating": 4.3,
+      "day": 1,
+      "category": "outdoor"
+    },
+    {
+      "poi_name": "Solang Valley",
+      "duration": 4.0,
+      "rating": 4.7,
+      "day": 2,
+      "category": "outdoor"
+    },
+    {
+      "poi_name": "Atal Tunnel",
+      "duration": 2.5,
+      "rating": 4.6,
+      "day": 2,
+      "category": "outdoor"
+    },
+    {
+      "poi_name": "Cafe 1947",
+      "duration": 1.5,
+      "rating": 4.4,
+      "day": 2,
+      "category": "food"
+    },
+    {
+      "poi_name": "Naggar Castle",
+      "duration": 2.5,
+      "rating": 4.5,
+      "day": 3,
+      "category": "indoor"
+    },
+    {
+      "poi_name": "Art Gallery",
+      "duration": 1.5,
+      "rating": 4.2,
+      "day": 3,
+      "category": "indoor"
+    }
+  ],
+
+  "visited_pois": ["Hadimba Temple", "Manu Temple", "Van Vihar"],
+  "dropped_pois": [],
+
+  "event_type": "delay",
+  "event_data": {
+    "delay_minutes": 90,
+    "reason": "Heavy traffic near Solang"
+  },
+
+  "severity": null,
+  "action": "spillover_and_rebalance",
+  "changes": {
+    "rescheduled": ["Mall Road Walk"],
+    "moved_to_next_day": ["Cafe 1947"],
+    "pulled_forward": ["Naggar Castle"],
+    "kept": [
+      "Mall Road Walk",
+      "Solang Valley",
+      "Atal Tunnel",
+      "Cafe 1947",
+      "Naggar Castle",
+      "Art Gallery"
+    ]
+  },
+
+  "new_itinerary": {
+    "days": [
+      {
+        "dayNumber": 1,
+        "places": [
+          {
+            "name": "Mall Road Walk",
+            "category": "outdoor",
+            "startTime": "14:00",
+            "endTime": "16:30",
+            "duration": 2.5,
+            "rating": 4.3,
+            "compressed": false,
+            "pulled_forward": false,
+            "rescheduled": true
+          }
+        ],
+        "summary": {
+          "totalPlaces": 1,
+          "totalDistance": 3.5,
+          "totalTime": 2.5
+        }
+      },
+      {
+        "dayNumber": 2,
+        "places": [
+          {
+            "name": "Solang Valley",
+            "category": "outdoor",
+            "startTime": "09:30",
+            "endTime": "13:30",
+            "duration": 4.0,
+            "rating": 4.7,
+            "compressed": false,
+            "pulled_forward": false,
+            "rescheduled": false
+          },
+          {
+            "name": "Atal Tunnel",
+            "category": "outdoor",
+            "startTime": "14:00",
+            "endTime": "16:30",
+            "duration": 2.5,
+            "rating": 4.6,
+            "compressed": false,
+            "pulled_forward": false,
+            "rescheduled": false
+          }
+        ],
+        "summary": {
+          "totalPlaces": 2,
+          "totalDistance": 10.5,
+          "totalTime": 6.5
+        }
+      },
+      {
+        "dayNumber": 3,
+        "places": [
+          {
+            "name": "Cafe 1947",
+            "category": "food",
+            "startTime": "09:00",
+            "endTime": "10:30",
+            "duration": 1.5,
+            "rating": 4.4,
+            "compressed": false,
+            "pulled_forward": false,
+            "rescheduled": true
+          },
+          {
+            "name": "Naggar Castle",
+            "category": "indoor",
+            "startTime": "11:00",
+            "endTime": "13:30",
+            "duration": 2.5,
+            "rating": 4.5,
+            "compressed": false,
+            "pulled_forward": true,
+            "rescheduled": false
+          },
+          {
+            "name": "Art Gallery",
+            "category": "indoor",
+            "startTime": "14:00",
+            "endTime": "15:30",
+            "duration": 1.5,
+            "rating": 4.2,
+            "compressed": false,
+            "pulled_forward": false,
+            "rescheduled": false
+          }
+        ],
+        "summary": {
+          "totalPlaces": 3,
+          "totalDistance": 7.0,
+          "totalTime": 5.5
+        }
+      }
+    ],
+    "summary": {
+      "totalDays": 3,
+      "totalPlaces": 6,
+      "optimized": true
+    }
+  }
+}
