@@ -1,50 +1,77 @@
-# Welcome to your Expo app 👋
+# Travel Assistant App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+An intelligent AI-powered Travel Assistant built with React Native (Expo) and a Python FastAPI backend. The app creates highly optimized travel itineraries using a Genetic Algorithm and offers advanced AI replanning features.
 
-## Get started
+---
 
-1. Install dependencies
+## 🛠 Project Architecture
 
+This repository consists of two main parts:
+1. **Frontend**: React Native application built with Expo (`/app` directory)
+2. **Backend**: Python FastAPI service handling AI and complex routing workflows (`/backend_extra` directory)
+
+---
+
+## 🚀 Getting Started
+
+To run this project locally, you will need to set up both the backend and frontend environments.
+
+### 1. Environment Secrets Setup
+Create a `.env` file in **both** the project root and the `backend_extra` folder with the following variables. (Ask the project owner for the valid keys):
+```env
+# Expo Client
+EXPO_PUBLIC_SUPABASE_URL=your_supabase_url
+EXPO_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+
+# Backend
+SUPABASE_URL=your_supabase_url
+SUPABASE_KEY=your_supabase_anon_key
+GOOGLE_API_KEY=your_google_maps_api_key
+WEATHER_API_KEY=your_openweather_api_key
+MISTRAL_API_KEYS=your_mistral_api_key
+```
+
+### 2. Backend Setup (Python FastAPI)
+1. Open a terminal and navigate to the backend directory:
+   ```bash
+   cd backend_extra
+   ```
+2. Create and activate a Python virtual environment:
+   ```bash
+   python -m venv venv
+   # On Windows:
+   venv\Scripts\activate
+   # On Mac/Linux:
+   source venv/bin/activate
+   ```
+3. Install the required Python dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Start the backend server:
+   ```bash
+   python -m uvicorn backend_app.main:app --reload --host 0.0.0.0 --port 5000
+   ```
+   *The backend will now be running at `http://localhost:5000`*
+
+### 3. Frontend Setup (React Native Expo)
+1. Open a new terminal session at the root of the project.
+2. Install the JavaScript dependencies:
    ```bash
    npm install
    ```
-
-2. Start the app
-
+3. Check and update the `API_BASE_URL` in `app/config/config.js` if necessary (make sure it points to your locally running backend `http://localhost:5000` or your machine's local IP address).
+4. Start the Expo development server:
    ```bash
    npx expo start
    ```
+5. Press `a` to open in an Android Emulator, `i` to open in an iOS Simulator, or scan the QR code using the **Expo Go** app on your physical mobile device.
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📝 Technologies Used
+- **Frontend**: React Native, Expo
+- **Backend**: Python, FastAPI
+- **Database & Auth**: Supabase
+- **AI & Logic**: LangChain, LangGraph, custom Genetic Algorithm
+- **External Services**: Mistral AI, Google Places API, OpenWeather API

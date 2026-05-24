@@ -62,3 +62,8 @@ ga_metrics/
 
 # Tests
 tests/
+
+# Isolated Scripts
+compute_metrics.py
+generate_graphs.py
+ga_convergence_thesis.png
